@@ -58,6 +58,11 @@ Ownership is transferred at every checkpoint.
 Buyers can check the authenticity before purchasing.
 
 
+<img width="1917" height="986" alt="image" src="https://github.com/user-attachments/assets/529f9962-0c10-454e-b47f-378e171bdaca" />
+
+<img width="1917" height="990" alt="image" src="https://github.com/user-attachments/assets/0fc28dc1-0f1b-4ed2-87db-b91ef27a571f" />
+
+
 # High-Level Overview:
 Helps prevent counterfeit luxury goods.
 
@@ -65,4 +70,5 @@ Helps prevent counterfeit luxury goods.
 Teaches real-world supply chain use cases.
 
 # RESULT : 
+The smart contract successfully tracks the supply chain of luxury goods, records ownership transfers, and enables buyers to verify product authenticity securely and transparently using blockchain technology.
 
